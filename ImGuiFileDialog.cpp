@@ -4424,7 +4424,7 @@ namespace IGFD
 		if (vOutShowColor)
 			ImGui::PushStyleColor(ImGuiCol_Text, vFileInfos->fileStyle->color);
 		if (*vOutFont)
-			ImGui::PushFont(*vOutFont);
+			ImGui::PushFont(*vOutFont, (*vOutFont)->LegacySize);
 	}
 
 	void IGFD::FileDialog::prEndFileColorIconStyle(const bool& vShowColor, ImFont* vFont)
